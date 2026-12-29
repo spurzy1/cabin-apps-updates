@@ -1,5 +1,5 @@
 {
-  "configVersion": 22,
+  "configVersion": 23,
   "sabrEnabled": true,
   "potMode": "visitor",
   "requestTimeoutMs": 20000,
@@ -61,14 +61,18 @@
   "cabinbox": {
     "latestVersionCode": 96,
     "latestVersionName": "2.20",
-    "apkUrl": "",
-    "sha256": "9a7fc0b5fceaf904905cc570e59ebd0563471263fe845c09a5a3957d7aac2624"
+    "apkUrl": "https://github.com/user-attachments/files/36978171/CabinBox-v2.20.zip",
+    "sha256": "9a7fc0b5fceaf904905cc570e59ebd0563471263fe845c09a5a3957d7aac2624",
+    "zipSha256": "f7be5e10f418bddc91e3eca8209dc085146c794face3371149f6a2ac0fed1d3b",
+    "releaseUrl": "https://github.com/spurzy1/cabin-apps-updates/releases/tag/Music"
   },
   "karaoke": {
     "latestVersionCode": 16,
     "latestVersionName": "2.6",
-    "apkUrl": "",
-    "sha256": "53841c9cf8cd04fc096de771b12cb35a91a4819b077cfa606d3341f87d006b90"
+    "apkUrl": "https://github.com/user-attachments/files/36978212/Karaoke-in-the-Cabin-v2.6.zip",
+    "sha256": "53841c9cf8cd04fc096de771b12cb35a91a4819b077cfa606d3341f87d006b90",
+    "zipSha256": "247851f688b74f87fe9988eeb459a357781fcecb2669437f495e8115653eb7b3",
+    "releaseUrl": "https://github.com/spurzy1/cabin-apps-updates/releases/tag/Karaoke"
   },
   "winnerWatermarkMs": 65000,
   "requestPacingMs": 500,
