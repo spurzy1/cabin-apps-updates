@@ -1,5 +1,5 @@
 {
-  "configVersion": 18,
+  "configVersion": 19,
   "sabrEnabled": true,
   "potMode": "visitor",
   "requestTimeoutMs": 20000,
@@ -59,16 +59,16 @@
     }
   ],
   "cabinbox": {
-    "latestVersionCode": 95,
-    "latestVersionName": "2.19",
+    "latestVersionCode": 96,
+    "latestVersionName": "2.20",
     "apkUrl": "",
-    "sha256": "9175dca0ee7fb78238298e64a728cfe20fbcb215942117a43bc4ef0db9ac64ba"
+    "sha256": "9a7fc0b5fceaf904905cc570e59ebd0563471263fe845c09a5a3957d7aac2624"
   },
   "karaoke": {
-    "latestVersionCode": 12,
-    "latestVersionName": "2.2",
+    "latestVersionCode": 13,
+    "latestVersionName": "2.3",
     "apkUrl": "",
-    "sha256": "467b80c270a52e6dc02d3dce8d34c37dcd9214c2b2dd9108a340cafa065fa049"
+    "sha256": "bb187964e13d9349cd482bc92ad2e276d9ac73f22b3d5a9a9092f2cc9edffc44"
   },
   "winnerWatermarkMs": 65000,
   "requestPacingMs": 500,
