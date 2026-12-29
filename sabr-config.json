@@ -1,5 +1,5 @@
 {
-  "configVersion": 17,
+  "configVersion": 18,
   "sabrEnabled": true,
   "potMode": "visitor",
   "requestTimeoutMs": 20000,
@@ -59,10 +59,10 @@
     }
   ],
   "cabinbox": {
-    "latestVersionCode": 94,
-    "latestVersionName": "2.18",
+    "latestVersionCode": 95,
+    "latestVersionName": "2.19",
     "apkUrl": "",
-    "sha256": "a3ca94081e76dd85a28445c5ce32c1c68b7d8c0341729c4a676528c47a4915a2"
+    "sha256": "9175dca0ee7fb78238298e64a728cfe20fbcb215942117a43bc4ef0db9ac64ba"
   },
   "karaoke": {
     "latestVersionCode": 12,
