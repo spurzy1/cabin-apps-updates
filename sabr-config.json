@@ -1,5 +1,5 @@
 {
-  "configVersion": 6,
+  "configVersion": 7,
   "sabrEnabled": true,
   "potMode": "visitor",
   "requestTimeoutMs": 20000,
@@ -59,10 +59,10 @@
     }
   ],
   "cabinbox": {
-    "latestVersionCode": 82,
-    "latestVersionName": "2.6",
+    "latestVersionCode": 83,
+    "latestVersionName": "2.7",
     "apkUrl": "",
-    "sha256": "5b55c047d771f94393de478bef29bdbb91507b9c839d93a7264d61ab76662e69"
+    "sha256": "59e1a5010de4c924d7c46b542faa2b2b2290473f11313b6755c7d1435952547a"
   },
   "karaoke": {
     "latestVersionCode": 12,
