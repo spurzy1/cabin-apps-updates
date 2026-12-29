@@ -1,0 +1,76 @@
+{
+  "configVersion": 6,
+  "sabrEnabled": true,
+  "potMode": "visitor",
+  "requestTimeoutMs": 20000,
+  "maxDryResponses": 6,
+  "maxRequests": 400,
+  "videoItags": [
+    136,
+    135,
+    134,
+    137,
+    133
+  ],
+  "audioItags": [
+    140,
+    139,
+    251,
+    250
+  ],
+  "clients": [
+    {
+      "name": "VISIONOS",
+      "jsType": "VISIONOS",
+      "clientId": 101,
+      "version": "1.02",
+      "userAgent": "Mozilla/5.0 (Macintosh; Intel Mac OS X 15_7_3) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15",
+      "deviceMake": "Apple",
+      "deviceModel": "RealityDevice17,1",
+      "osName": "visionOS",
+      "osVersion": "26.5.23O471",
+      "webFamily": false,
+      "nativeResolve": true,
+      "enabled": true
+    },
+    {
+      "name": "WEB_REMIX",
+      "jsType": "YTMUSIC",
+      "clientId": 67,
+      "version": "1.20250219.01.00",
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0.0.0 Safari/537.36",
+      "osName": "Windows",
+      "osVersion": "10.0",
+      "webFamily": true,
+      "enabled": true
+    },
+    {
+      "name": "TVHTML5_SIMPLY",
+      "jsType": "TV_SIMPLY",
+      "clientId": 75,
+      "version": "1.0",
+      "userAgent": "Mozilla/5.0 (ChromiumStylePlatform) Cobalt/Version",
+      "deviceMake": "Samsung",
+      "deviceModel": "SmartTV",
+      "osName": "Tizen",
+      "osVersion": "6.5",
+      "webFamily": true,
+      "enabled": true
+    }
+  ],
+  "cabinbox": {
+    "latestVersionCode": 82,
+    "latestVersionName": "2.6",
+    "apkUrl": "",
+    "sha256": "5b55c047d771f94393de478bef29bdbb91507b9c839d93a7264d61ab76662e69"
+  },
+  "karaoke": {
+    "latestVersionCode": 12,
+    "latestVersionName": "2.2",
+    "apkUrl": "",
+    "sha256": "467b80c270a52e6dc02d3dce8d34c37dcd9214c2b2dd9108a340cafa065fa049"
+  },
+  "winnerWatermarkMs": 65000,
+  "requestPacingMs": 500,
+  "maxSessionAttempts": 4
+}
