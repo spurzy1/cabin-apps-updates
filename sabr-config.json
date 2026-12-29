@@ -1,5 +1,5 @@
 {
-  "configVersion": 20,
+  "configVersion": 21,
   "sabrEnabled": true,
   "potMode": "visitor",
   "requestTimeoutMs": 20000,
@@ -65,10 +65,10 @@
     "sha256": "9a7fc0b5fceaf904905cc570e59ebd0563471263fe845c09a5a3957d7aac2624"
   },
   "karaoke": {
-    "latestVersionCode": 14,
-    "latestVersionName": "2.4",
+    "latestVersionCode": 15,
+    "latestVersionName": "2.5",
     "apkUrl": "",
-    "sha256": "26788d4e37fcac5ed3820c2d96aec220b936c5a51a939113b2b3ccf124ed9906"
+    "sha256": "47217f51a934e4c4d6207dbdc01617ea16eacf551b7aa9b63a56255dfbf79b9c"
   },
   "winnerWatermarkMs": 65000,
   "requestPacingMs": 500,
