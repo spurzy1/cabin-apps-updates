@@ -1,5 +1,5 @@
 {
-  "configVersion": 25,
+  "configVersion": 26,
   "sabrEnabled": true,
   "potMode": "visitor",
   "requestTimeoutMs": 20000,
@@ -76,5 +76,13 @@
   },
   "winnerWatermarkMs": 65000,
   "requestPacingMs": 500,
-  "maxSessionAttempts": 4
+  "maxSessionAttempts": 4,
+  "duet": {
+    "latestVersionCode": 20,
+    "latestVersionName": "2.0",
+    "apkUrl": "https://github.com/user-attachments/files/37082503/Duet-v2.0.zip",
+    "sha256": "6104d43b1ce26da4cb0191b06ff713c06f8966462d3afe1d26cb457ef6479d95",
+    "zipSha256": "905d461cd68df6a0737ad835a8ef440e434249bba7fbf3c0180425007ad5eff5",
+    "releaseUrl": "https://github.com/spurzy1/cabin-apps-updates/releases/tag/Duet"
+  }
 }
